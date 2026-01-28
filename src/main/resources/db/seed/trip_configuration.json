@@ -1,0 +1,946 @@
+{
+    "DKK": {
+        "innercity": {
+            "ondemand": {
+                "bodyrent": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.8,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 2.2,
+                                "minimum_hours": 4
+                            },
+                            "xl": {
+                                "multiplier": 2.5,
+                                "minimum_hours": 4
+                            },
+                            "xl+": {
+                                "multiplier": 3,
+                                "minimum_hours": 4
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.3,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 1.6,
+                                "minimum_hours": 4
+                            }
+                        }
+                    }
+                },
+                "hourly": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.4,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 1.8,
+                                "minimum_hours": 1
+                            },
+                            "xl": {
+                                "multiplier": 2,
+                                "minimum_hours": 1
+                            },
+                            "xl+": {
+                                "multiplier": 2.5,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.1,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 1.4,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "minimum_hours": 1
+                            }
+                        }
+                    }
+                },
+                "oneway": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1
+                            },
+                            "prime": {
+                                "multiplier": 1.35
+                            },
+                            "xl": {
+                                "multiplier": 1.4
+                            },
+                            "xl+": {
+                                "multiplier": 1.8
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 0.7,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 0.9,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 0.85,
+                                "exclude_zone_code": [
+                                    "INDUSTRIAL_ZONE"
+                                ]
+                            }
+                        }
+                    },
+                    "delivery": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "max_weight": 25
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 0.8,
+                                "max_weight": 5
+                            },
+                            "prime": {
+                                "multiplier": 1,
+                                "max_weight": 8
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1,
+                                "max_weight": 15
+                            }
+                        }
+                    }
+                },
+                "roundtrip": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.6
+                            },
+                            "prime": {
+                                "multiplier": 2
+                            },
+                            "xl": {
+                                "multiplier": 2.2
+                            },
+                            "xl+": {
+                                "multiplier": 2.8
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 1.5,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.4,
+                                "exclude_zone_code": [
+                                    "INDUSTRIAL_ZONE"
+                                ]
+                            }
+                        }
+                    }
+                }
+            },
+            "scheduled": {
+                "bodyrent": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.5,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 1.9,
+                                "minimum_hours": 4
+                            },
+                            "xl": {
+                                "multiplier": 2.1,
+                                "minimum_hours": 4
+                            },
+                            "xl+": {
+                                "multiplier": 2.6,
+                                "minimum_hours": 4
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.1,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 1.4,
+                                "minimum_hours": 4
+                            }
+                        }
+                    }
+                },
+                "hourly": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 1.5,
+                                "minimum_hours": 1
+                            },
+                            "xl": {
+                                "multiplier": 1.7,
+                                "minimum_hours": 1
+                            },
+                            "xl+": {
+                                "multiplier": 2.2,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 0.9,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 1.2,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1,
+                                "minimum_hours": 1
+                            }
+                        }
+                    }
+                },
+                "oneway": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 0.9
+                            },
+                            "prime": {
+                                "multiplier": 1.2
+                            },
+                            "xl": {
+                                "multiplier": 1.3
+                            },
+                            "xl+": {
+                                "multiplier": 1.6
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 0.6,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 0.8,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 0.75,
+                                "exclude_zone_code": [
+                                    "INDUSTRIAL_ZONE"
+                                ]
+                            }
+                        }
+                    },
+                    "delivery": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1,
+                                "max_weight": 30
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 0.7,
+                                "max_weight": 6
+                            },
+                            "prime": {
+                                "multiplier": 0.9,
+                                "max_weight": 10
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 0.85,
+                                "max_weight": 20
+                            }
+                        }
+                    }
+                },
+                "roundtrip": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.4
+                            },
+                            "prime": {
+                                "multiplier": 1.8
+                            },
+                            "xl": {
+                                "multiplier": 2
+                            },
+                            "xl+": {
+                                "multiplier": 2.5
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 1.3,
+                                "exclude_zone_code": [
+                                    "HIGHWAY_ZONE",
+                                    "RESTRICTED_AREA"
+                                ]
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "exclude_zone_code": [
+                                    "INDUSTRIAL_ZONE"
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "intercity": {
+            "ondemand": {
+                "bodyrent": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 2.5,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 3.2,
+                                "minimum_hours": 4
+                            },
+                            "xl": {
+                                "multiplier": 3.8,
+                                "minimum_hours": 4
+                            },
+                            "xl+": {
+                                "multiplier": 4.5,
+                                "minimum_hours": 4
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.8,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 2.3,
+                                "minimum_hours": 4
+                            }
+                        }
+                    }
+                },
+                "hourly": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 2,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 2.6,
+                                "minimum_hours": 1
+                            },
+                            "xl": {
+                                "multiplier": 3,
+                                "minimum_hours": 1
+                            },
+                            "xl+": {
+                                "multiplier": 3.8,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.4,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 1.8,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.6,
+                                "minimum_hours": 1
+                            }
+                        }
+                    }
+                },
+                "oneway": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.8
+                            },
+                            "prime": {
+                                "multiplier": 2.4
+                            },
+                            "xl": {
+                                "multiplier": 2.8
+                            },
+                            "xl+": {
+                                "multiplier": 3.5
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 1.6,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.4,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ",
+                                    "MANIKGANJ"
+                                ]
+                            }
+                        }
+                    },
+                    "delivery": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 2.2,
+                                "max_weight": 35
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.6,
+                                "max_weight": 3
+                            },
+                            "prime": {
+                                "multiplier": 2,
+                                "max_weight": 5
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.8,
+                                "max_weight": 25
+                            }
+                        }
+                    }
+                },
+                "roundtrip": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 3.2
+                            },
+                            "prime": {
+                                "multiplier": 4
+                            },
+                            "xl": {
+                                "multiplier": 4.8
+                            },
+                            "xl+": {
+                                "multiplier": 6
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 2.2,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 2.8,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 2.6,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ",
+                                    "MANIKGANJ"
+                                ]
+                            }
+                        }
+                    }
+                }
+            },
+            "scheduled": {
+                "bodyrent": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 2.2,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 2.8,
+                                "minimum_hours": 4
+                            },
+                            "xl": {
+                                "multiplier": 3.3,
+                                "minimum_hours": 4
+                            },
+                            "xl+": {
+                                "multiplier": 4,
+                                "minimum_hours": 4
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.5,
+                                "minimum_hours": 4
+                            },
+                            "prime": {
+                                "multiplier": 2,
+                                "minimum_hours": 4
+                            }
+                        }
+                    }
+                },
+                "hourly": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.7,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 2.2,
+                                "minimum_hours": 1
+                            },
+                            "xl": {
+                                "multiplier": 2.6,
+                                "minimum_hours": 1
+                            },
+                            "xl+": {
+                                "multiplier": 3.3,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "minimum_hours": 1
+                            },
+                            "prime": {
+                                "multiplier": 1.5,
+                                "minimum_hours": 1
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.4,
+                                "minimum_hours": 1
+                            }
+                        }
+                    }
+                },
+                "oneway": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.5
+                            },
+                            "prime": {
+                                "multiplier": 2
+                            },
+                            "xl": {
+                                "multiplier": 2.4
+                            },
+                            "xl+": {
+                                "multiplier": 3
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 1.3,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ",
+                                    "MANIKGANJ"
+                                ]
+                            }
+                        }
+                    },
+                    "delivery": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.8,
+                                "max_weight": 40
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.3,
+                                "max_weight": 4
+                            },
+                            "prime": {
+                                "multiplier": 1.6,
+                                "max_weight": 6
+                            }
+                        },
+                        "cng": {
+                            "economy": {
+                                "multiplier": 1.5,
+                                "max_weight": 30
+                            }
+                        }
+                    }
+                },
+                "roundtrip": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 2.8
+                            },
+                            "prime": {
+                                "multiplier": 3.5
+                            },
+                            "xl": {
+                                "multiplier": 4.2
+                            },
+                            "xl+": {
+                                "multiplier": 5.2
+                            }
+                        },
+                        "bike": {
+                            "economy": {
+                                "multiplier": 1.8,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 2.3,
+                                "include_zone_code": [
+                                    "GAZIPUR",
+                                    "NARAYANGANJ",
+                                    "SAVAR",
+                                    "KERANIGANJ"
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "fixed": {
+            "ondemand": {
+                "oneway": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.2,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 1.6,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl": {
+                                "multiplier": 1.8,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl+": {
+                                "multiplier": 2.3,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            }
+                        },
+                        "bike": {
+                            "prime": {
+                                "multiplier": 1.4,
+                                "special_zone_code": [
+                                    "RAILWAY_CENTRAL",
+                                    "RAILWAY_EAST",
+                                    "BUS_TERMINAL"
+                                ]
+                            }
+                        }
+                    }
+                },
+                "roundtrip": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 2,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 2.6,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl": {
+                                "multiplier": 3,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl+": {
+                                "multiplier": 3.8,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            }
+                        },
+                        "bike": {
+                            "prime": {
+                                "multiplier": 2.2,
+                                "special_zone_code": [
+                                    "RAILWAY_CENTRAL",
+                                    "RAILWAY_EAST",
+                                    "BUS_TERMINAL"
+                                ]
+                            }
+                        }
+                    }
+                }
+            },
+            "scheduled": {
+                "oneway": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 1.4,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl": {
+                                "multiplier": 1.6,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl+": {
+                                "multiplier": 2,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            }
+                        },
+                        "bike": {
+                            "prime": {
+                                "multiplier": 1.2,
+                                "special_zone_code": [
+                                    "RAILWAY_CENTRAL",
+                                    "RAILWAY_EAST",
+                                    "BUS_TERMINAL"
+                                ]
+                            }
+                        }
+                    }
+                },
+                "roundtrip": {
+                    "ride": {
+                        "car": {
+                            "economy": {
+                                "multiplier": 1.8,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "prime": {
+                                "multiplier": 2.3,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl": {
+                                "multiplier": 2.7,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            },
+                            "xl+": {
+                                "multiplier": 3.4,
+                                "special_zone_code": [
+                                    "AIRPORT_T1",
+                                    "AIRPORT_T2",
+                                    "AIRPORT_T3"
+                                ]
+                            }
+                        },
+                        "bike": {
+                            "prime": {
+                                "multiplier": 1.9,
+                                "special_zone_code": [
+                                    "RAILWAY_CENTRAL",
+                                    "RAILWAY_EAST",
+                                    "BUS_TERMINAL"
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

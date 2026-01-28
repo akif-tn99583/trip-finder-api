@@ -1,0 +1,3 @@
+ALTER TABLE suggested_service
+ADD COLUMN active BOOLEAN DEFAULT FALSE,
+DROP COLUMN trending;

@@ -1,0 +1,3 @@
+ALTER TABLE trip_tracker
+ADD COLUMN is_changed_location BOOLEAN NOT NULL DEFAULT FALSE;
+
